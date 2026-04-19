@@ -69,7 +69,7 @@ Climate-Trend-Analyzer/
 
 ### 1. Clone Repository
 ```bash
-git clone 
+git clone https://github.com/sahilGit04/Climate-Trend-Analyzer.git
 cd climate-trend-analyzer
 2. Create Virtual Environment
 # Windows
