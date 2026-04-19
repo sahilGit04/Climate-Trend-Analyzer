@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data files (optional: comment if you want to upload dataset)
+data/raw/*
+data/processed/*
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Output files
+outputs/*
+reports/*.html
+reports/*.pdf
+
+# Streamlit cache
+.streamlit/
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+*.bak
